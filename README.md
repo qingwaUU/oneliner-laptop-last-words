@@ -1,9 +1,8 @@
 # The Funniest One-Line Thing Your Laptop Said Before Dying
 
-[![License: MIT](https://img.shields.io/github/license/qingwaUU/oneliner-laptop-last-words)](https://github.com/qingwaUU/oneliner-laptop-last-words/blob/main/LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/qingwaUU/oneliner-laptop-last-words)](https://github.com/qingwaUU/oneliner-laptop-last-words/commits/main)
-[![Stars](https://img.shields.io/github/stars/qingwaUU/oneliner-laptop-last-words)](https://github.com/qingwaUU/oneliner-laptop-last-words/stargazers)
-[![Repo size](https://img.shields.io/github/repo-size/qingwaUU/oneliner-laptop-last-words)](https://github.com/qingwaUU/oneliner-laptop-last-words)
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/qingwaUU/oneliner-laptop-last-words/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/qingwaUU/oneliner-laptop-last-words/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 
 A [make.fun](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658) bounty entry: one line, the funniest thing a laptop says as it dies at 1% battery with a flickering screen.
 
@@ -11,7 +10,7 @@ A [make.fun](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing
 
 > Don't cry. I spent my last 1% deleting your search history.
 
-59 characters. One line, in English, in the laptop's own voice: dramatic, a little selfless, and gone before you can thank it.
+59 characters. One line, in English, in the laptop's own voice — dramatic, a little selfless, and gone before you can thank it.
 
 ## How it works
 
